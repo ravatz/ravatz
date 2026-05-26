@@ -68,7 +68,6 @@ Web dashboards       -> admin panels, internal tools, self-hosted apps
 ### GitHub Snapshot
 
 <p align="center">
-  <img src="https://img.shields.io/badge/public_repos-24-2563eb?style=for-the-badge&logo=github" alt="Public repositories" />
   <img src="https://img.shields.io/badge/focus-automation%20%26%20backend-14b8a6?style=for-the-badge" alt="Focus" />
 </p>
 
